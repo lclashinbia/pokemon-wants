@@ -1,0 +1,16 @@
+{
+ "name": "Pokemon want list",
+ "short_name": "Wants",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0f1115",
+ "theme_color": "#0f1115",
+ "icons": [
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
